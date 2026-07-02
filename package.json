@@ -1,0 +1,27 @@
+{
+  "name": "snakegame",
+  "version": "1.0.0",
+  "description": "Snake Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "HP",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^37.0.0",
+    "electron-builder": "^26.15.3"
+  },
+  "build": {
+    "appId": "com.hp.snakegame",
+    "productName": "Snake Game",
+    "files": [
+      "main.js",
+      "snake.html"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
